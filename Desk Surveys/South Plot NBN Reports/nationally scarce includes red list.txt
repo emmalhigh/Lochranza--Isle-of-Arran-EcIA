@@ -1,0 +1,6 @@
+LSID,Species Name,Taxon Concept,Taxon Rank,Kingdom,Phylum,Class,Order,Family,Genus,Vernacular Name,Number of records,Invasive
+"Arthrorhaphis grisea|NHMSYS0001475037||Fungi|Arthrorhaphidaceae","Arthrorhaphis grisea","Th. Fr.",,"SPECIES","Fungi","Ascomycota","Lecanoromycetes",,"Arthrorhaphidaceae","Arthrorhaphis","Arthrorhaphis grisea",,"1",""
+"Cladonia coccifera s. lat.|BMSSYS0000533659|Scarlet-Cup Lichen|Fungi|Cladoniaceae","Cladonia coccifera s. lat.",,,"SPECIES_SENSU_LATO","Fungi","Ascomycota","Lecanoromycetes","Lecanorales","Cladoniaceae","Cladonia",,,"1",""
+"Immersaria athroocarpa|NBNSYS0000149501||Fungi|Lecideaceae","Immersaria athroocarpa","(Ach.) Rambold & Pietschm.",,"SPECIES","Fungi","Ascomycota","Lecanoromycetes","Lecideales","Lecideaceae","Immersaria","Immersaria athroocarpa",,"1",""
+"Roselliniopsis tartaricola|BMSSYS0000016470||Fungi|","Roselliniopsis tartaricola","(Linds.) Matzer",,"SPECIES","Fungi","Ascomycota","Sordariomycetes","Sordariales",,"Roselliniopsis","Roselliniopsis tartaricola",,"1",""
+"Xanthoria ucrainica|BMSSYS0000019757||Fungi|Teloschistaceae","Xanthoria ucrainica","S.Y. Kondr.",,"SPECIES","Fungi","Ascomycota","Lecanoromycetes","Teloschistales","Teloschistaceae","Xanthoria","Xanthoria ucrainica",,"1",""
